@@ -7,7 +7,7 @@ import SignUp from './pages/SignUp';
 import SignIn from './pages/SignIn';
 import Media from './pages/Media';
 import Masterclass from './pages/Masterclass';
-import Tasks from './pages/Tasks';
+import TaskDetailsPage from './pages/TaskDetailsPage';
 
 function App() {
   const { loading } = useAuth();
@@ -37,7 +37,7 @@ function App() {
         <Route path="/signin" element={<SignIn />} />
         <Route path="/media" element={<Media />} />
         <Route path="/masterclass" element={<Masterclass />} />
-        <Route path="/tasks" element={<Tasks />} />
+        <Route path="/projects/:projectId/milestones/:milestoneId/tasks/:taskId" element={<TaskDetailsPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </>
