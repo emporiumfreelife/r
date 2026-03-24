@@ -28,10 +28,8 @@ export default function SignIn() {
 
       if (redirect) {
         navigate(redirect);
-      } else if (user?.role === 'creator') {
-        navigate('/dashboard');
       } else {
-        navigate('/account');
+        navigate('/media');
       }
     } catch (err: any) {
       setError(err.message || 'Failed to sign in');

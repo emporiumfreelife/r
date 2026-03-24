@@ -413,13 +413,13 @@ export default function LandingPage() {
                   name: 'Member Account',
                   description: 'Support creators, follow favorites, access exclusive media and events.',
                   benefits: ['Exclusive Media', 'Follow & Support', 'Priority Access', 'Community'],
-                  link: '/members-membership'
+                  link: '/signup'
                 },
                 {
                   name: 'Creator Account',
                   description: 'Build a standout portfolio, stream your media, access masterclasses, and apply to projects.',
                   benefits: ['Advanced Portfolio', 'Media & Streaming', 'Masterclasses', 'Career Projects'],
-                  link: '/creators-membership'
+                  link: '/signup'
                 }
               ].map((tier, index) => {
                 const isCreator = tier.name.includes('Creator');
