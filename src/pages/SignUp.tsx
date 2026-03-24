@@ -36,11 +36,7 @@ export default function SignUp() {
     setLoading(true);
     try {
       await signUp(formData);
-      if (formData.accountType === 'creator') {
-        navigate('/dashboard');
-      } else {
-        navigate('/account');
-      }
+      navigate('/media');
     } catch (err: any) {
       setError(err.message || 'Failed to create account');
     } finally {

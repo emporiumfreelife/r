@@ -17,40 +17,11 @@ export default function Navbar() {
   };
 
   const getNavLinks = () => {
-    if (user) {
-      if (user.role === 'creator') {
-        return [
-          { path: '/dashboard', label: 'Dashboard' },
-          { path: '/creators-membership', label: 'Membership' },
-          { path: '/portfolio', label: 'Portfolio' },
-          { path: '/content', label: 'Content' },
-          { path: '/media', label: 'Media' },
-          { path: '/masterclass', label: 'Masterclass' },
-          { path: '/projects', label: 'Projects' },
-          { path: '/events', label: 'Events' },
-          { path: '/books', label: 'Books' },
-        ];
-      } else {
-        return [
-          { path: '/settings', label: 'Settings' },
-          { path: '/account', label: 'Account' },
-          { path: '/connect', label: 'Connect' },
-          { path: '/members-membership', label: 'Membership' },
-          { path: '/media', label: 'Media' },
-          { path: '/masterclass', label: 'Masterclass' },
-          { path: '/projects', label: 'Projects' },
-          { path: '/events', label: 'Events' },
-          { path: '/books', label: 'Books' },
-        ];
-      }
-    } else {
-      return [
-        { path: '/media', label: 'Media' },
-        { path: '/masterclass', label: 'Masterclass' },
-        { path: '/projects', label: 'Projects' },
-        { path: '/events', label: 'Events' },
-      ];
-    }
+    return [
+      { path: '/media', label: 'Media' },
+      { path: '/masterclass', label: 'Masterclass' },
+      { path: '/tasks', label: 'Tasks' },
+    ];
   };
 
   const navLinks = getNavLinks();
@@ -130,14 +101,6 @@ export default function Navbar() {
                     {showUserMenu && (
                       <div className="absolute right-0 mt-2 w-48 bg-gray-800 rounded-lg shadow-xl border border-gray-700">
                         <div className="py-2">
-                          <Link
-                            to="/profile"
-                            className="flex items-center px-4 py-2 text-sm text-white hover:bg-white/10 transition-colors"
-                            onClick={() => setShowUserMenu(false)}
-                          >
-                            <Settings className="w-4 h-4 mr-3" />
-                            Profile Settings
-                          </Link>
                           <div className="px-4 py-2 text-sm text-gray-300">
                             Loyalty Points: <span className="text-yellow-400 font-medium">{user.loyaltyPoints}</span>
                           </div>
